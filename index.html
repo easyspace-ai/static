@@ -27,196 +27,62 @@
   }
 
   html { scroll-behavior: smooth; }
-
-  body {
-    background: var(--warm-white);
-    color: var(--ink);
-    font-family: var(--sans);
-    font-weight: 400;
-    line-height: 1.75;
-    font-size: 16px;
-    -webkit-font-smoothing: antialiased;
-  }
-
+  body { background: var(--warm-white); color: var(--ink); font-family: var(--sans); font-weight: 400; line-height: 1.75; font-size: 16px; -webkit-font-smoothing: antialiased; }
   body.zh { font-family: var(--sans-cn); }
   body.zh h1, body.zh h2, body.zh h3, body.zh .team-name { font-family: var(--serif-cn); }
   body.zh .nav-logo { font-family: var(--serif-cn); }
 
-  /* LANG SWITCHER */
-  .lang-switcher {
-    display: flex;
-    align-items: center;
-    gap: 0.3rem;
-    font-size: 0.72rem;
-    letter-spacing: 0.08em;
-  }
-  .lang-btn {
-    background: none;
-    border: none;
-    cursor: pointer;
-    font-family: var(--sans);
-    font-size: 0.72rem;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    color: var(--ink-light);
-    padding: 0.2rem 0.4rem;
-    transition: color 0.2s;
-  }
+  .lang-switcher { display: flex; align-items: center; gap: 0.3rem; font-size: 0.72rem; letter-spacing: 0.08em; }
+  .lang-btn { background: none; border: none; cursor: pointer; font-family: var(--sans); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-light); padding: 0.2rem 0.4rem; transition: color 0.2s; }
   .lang-btn.active { color: var(--gold); font-weight: 500; }
   .lang-btn:hover { color: var(--ink); }
   .lang-divider { color: var(--border-strong); font-size: 0.8rem; }
 
-  /* NAV */
-  nav {
-    position: fixed;
-    top: 0; left: 0; right: 0;
-    z-index: 100;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    padding: 1.2rem var(--px);
-    background: rgba(253,251,248,0.95);
-    backdrop-filter: blur(12px);
-    border-bottom: 0.5px solid var(--border);
-    gap: 1rem;
-  }
-
-  .nav-logo {
-    font-family: var(--serif);
-    font-size: 1.1rem;
-    font-weight: 500;
-    letter-spacing: 0.04em;
-    color: var(--ink);
-    text-decoration: none;
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
+  nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.2rem var(--px); background: rgba(253,251,248,0.95); backdrop-filter: blur(12px); border-bottom: 0.5px solid var(--border); gap: 1rem; }
+  .nav-logo { font-family: var(--serif); font-size: 1.1rem; font-weight: 500; letter-spacing: 0.04em; color: var(--ink); text-decoration: none; white-space: nowrap; flex-shrink: 0; }
   .nav-logo span { color: var(--gold); }
-
-  .nav-right {
-    display: flex;
-    align-items: center;
-    gap: 2rem;
-  }
-
-  .nav-links {
-    display: flex;
-    gap: 1.5rem;
-    list-style: none;
-  }
-  .nav-links a {
-    font-size: 0.72rem;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    font-weight: 400;
-    color: var(--ink-mid);
-    text-decoration: none;
-    transition: color 0.2s;
-    white-space: nowrap;
-  }
+  .nav-right { display: flex; align-items: center; gap: 2rem; }
+  .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+  .nav-links a { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; font-weight: 400; color: var(--ink-mid); text-decoration: none; transition: color 0.2s; white-space: nowrap; }
   .nav-links a:hover { color: var(--gold); }
-
-  .nav-toggle {
-    display: none;
-    flex-direction: column;
-    gap: 5px;
-    cursor: pointer;
-    padding: 4px;
-  }
+  .nav-toggle { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
   .nav-toggle span { display: block; width: 22px; height: 1.5px; background: var(--ink); }
 
-  .mobile-menu {
-    display: none;
-    position: fixed;
-    top: 0; left: 0; right: 0; bottom: 0;
-    background: var(--warm-white);
-    z-index: 99;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 2.5rem;
-  }
+  .mobile-menu { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: var(--warm-white); z-index: 99; flex-direction: column; align-items: center; justify-content: center; gap: 2.5rem; }
   .mobile-menu.open { display: flex; }
-  .mobile-menu a {
-    font-size: 1.1rem;
-    letter-spacing: 0.12em;
-    text-transform: uppercase;
-    color: var(--ink);
-    text-decoration: none;
-  }
-  .mobile-menu-close {
-    position: absolute;
-    top: 1.4rem; right: 1.5rem;
-    font-size: 1.5rem;
-    cursor: pointer;
-    color: var(--ink);
-    background: none;
-    border: none;
-    line-height: 1;
-  }
+  .mobile-menu a { font-size: 1.1rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); text-decoration: none; }
+  .mobile-menu-close { position: absolute; top: 1.4rem; right: 1.5rem; font-size: 1.5rem; cursor: pointer; color: var(--ink); background: none; border: none; line-height: 1; }
   .mobile-menu .lang-switcher { margin-top: 1rem; }
 
-  /* HERO */
-  .hero {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: flex-end;
-    padding: 0 var(--px) 5rem;
-    position: relative;
-    overflow: hidden;
-    background: var(--cream);
-  }
-
+  .hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: flex-end; padding: 0 var(--px) 5rem; position: relative; overflow: hidden; background: var(--cream); }
   .hero-bg-line { position: absolute; top: 0; bottom: 0; right: 38%; width: 0.5px; background: var(--border); }
   .hero-bg-dot { position: absolute; width: 300px; height: 300px; border-radius: 50%; border: 0.5px solid var(--border); right: 2%; top: 20%; }
   .hero-bg-dot-2 { position: absolute; width: 160px; height: 160px; border-radius: 50%; border: 0.5px solid var(--border); right: 10%; top: 30%; }
-
   .hero-label { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.5rem; }
-
-  .hero h1 {
-    font-family: var(--serif);
-    font-size: clamp(2.2rem, 7vw, 4.2rem);
-    font-weight: 300;
-    line-height: 1.18;
-    color: var(--ink);
-    margin-bottom: 1.8rem;
-  }
+  .hero h1 { font-family: var(--serif); font-size: clamp(2.2rem, 7vw, 4.2rem); font-weight: 300; line-height: 1.18; color: var(--ink); margin-bottom: 1.8rem; }
   body.zh .hero h1 { line-height: 1.4; }
   .hero h1 em { font-style: italic; color: var(--gold); }
   body.zh .hero h1 em { font-style: normal; }
-
   .hero-sub { max-width: 520px; font-size: 0.95rem; color: var(--ink-mid); line-height: 1.8; margin-bottom: 2.5rem; }
-
-  .hero-cta {
-    display: inline-flex; align-items: center; gap: 0.7rem;
-    font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--ink); text-decoration: none;
-    border-bottom: 1px solid var(--gold); padding-bottom: 0.3rem;
-    transition: color 0.2s;
-  }
+  .hero-cta { display: inline-flex; align-items: center; gap: 0.7rem; font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); padding-bottom: 0.3rem; transition: color 0.2s; }
   .hero-cta:hover { color: var(--gold); }
   .hero-cta .arrow { transition: transform 0.2s; }
   .hero-cta:hover .arrow { transform: translateX(4px); }
 
-  /* SECTIONS */
   section { padding: 5rem var(--px); }
 
-  .section-label { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.2rem; font-weight: 400; }
+  p.section-label { font-size: 14.6px !important; letter-spacing: 0.18em !important; text-transform: uppercase !important; color: var(--gold) !important; margin-bottom: 1.2rem !important; font-weight: 400 !important; font-family: var(--sans) !important; }
 
   h2 { font-family: var(--serif); font-size: clamp(1.8rem, 5vw, 3rem); font-weight: 300; line-height: 1.2; color: var(--ink); }
   body.zh h2 { line-height: 1.5; }
 
-  /* WHO */
   .who { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; border-top: 0.5px solid var(--border); }
-  .who-text .section-label { color: var(--gold); }
   .who-text p { font-size: 1rem; color: #3A3830; line-height: 1.85; margin-top: 1.5rem; }
   .who-visual { display: flex; flex-direction: column; gap: 1px; }
   .who-stat { padding: 1.8rem 2rem; background: var(--cream); border: 0.5px solid var(--border); }
   .who-stat-num { font-family: var(--serif); font-size: 2.8rem; font-weight: 300; color: var(--gold); line-height: 1; margin-bottom: 0.4rem; }
   .who-stat-label { font-size: 0.82rem; letter-spacing: 0.06em; color: var(--ink-mid); line-height: 1.5; }
 
-  /* WHAT */
   .what { background: var(--cream); border-top: 0.5px solid var(--border); }
   .what-intro { max-width: 640px; font-size: 1rem; color: #3A3830; line-height: 1.85; margin: 1.5rem 0 3rem; }
   .what-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border-strong); border: 0.5px solid var(--border-strong); }
@@ -226,7 +92,6 @@
   body.zh .what-card h3 { line-height: 1.6; }
   .what-card p { font-size: 0.9rem; color: #3A3830; line-height: 1.85; }
 
-  /* HOW */
   .how { border-top: 0.5px solid var(--border); }
   .how-intro { max-width: 560px; font-size: 1rem; color: #3A3830; line-height: 1.85; margin: 1.5rem 0 3rem; }
   .how-modes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
@@ -237,18 +102,40 @@
 
   /* TEAM */
   .about { background: var(--ink); color: var(--warm-white); border-top: 0.5px solid var(--border); }
-  .about .section-label { color: var(--gold); }
   .about h2 { color: var(--cream); }
   .about-intro { max-width: 640px; font-size: 1rem; color: rgba(247,244,238,0.65); line-height: 1.85; margin: 1.5rem 0 3.5rem; }
   .team-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; }
-  .team-card { border-top: 0.5px solid rgba(247,244,238,0.15); padding-top: 2rem; }
+
+  .team-card {
+    border-top: 0.5px solid rgba(247,244,238,0.15);
+    padding-top: 2rem;
+  }
+
+  .team-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .team-header-text { flex: 1; }
+
+  .team-photo {
+    width: 140px;
+    height: 160px;
+    object-fit: cover;
+    object-position: center top;
+    flex-shrink: 0;
+    border: 0.5px solid rgba(247,244,238,0.15);
+  }
+
   .team-name { font-family: var(--serif); font-size: 1.75rem; font-weight: 400; color: var(--cream); margin-bottom: 0.3rem; }
-  .team-loc { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 1.5rem; }
+  .team-loc { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-light); }
   .team-bio { font-size: 0.88rem; color: rgba(247,244,238,0.6); line-height: 1.9; }
   .team-bio p { margin-bottom: 0.9rem; }
   .team-bio p:last-child { margin-bottom: 0; }
 
-  /* INTEL */
   .intel { border-top: 0.5px solid var(--border); background: var(--cream); }
   .intel-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: start; }
   .intel-text p { font-size: 0.97rem; color: var(--ink-mid); line-height: 1.85; margin-top: 1.5rem; }
@@ -261,7 +148,6 @@
   body.zh .intel-pillar-title { font-family: var(--serif-cn); }
   .intel-pillar-desc { font-size: 0.83rem; color: var(--ink-mid); line-height: 1.7; }
 
-  /* PORTUGAL */
   .portugal { border-top: 0.5px solid var(--border); background: var(--warm-white); }
   .portugal-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
   .portugal-text p { font-size: 0.97rem; color: var(--ink-mid); line-height: 1.85; margin-top: 1.2rem; }
@@ -271,39 +157,25 @@
   .portugal-fact-text { font-size: 0.88rem; color: var(--ink-mid); line-height: 1.65; }
   .portugal-fact-text strong { display: block; font-weight: 500; color: var(--ink); font-size: 0.92rem; margin-bottom: 0.15rem; }
 
-  /* CONTACT */
   .contact { border-top: 0.5px solid var(--border); background: var(--cream); }
   .contact-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 6rem; align-items: start; }
   .contact-text p { font-size: 1rem; color: var(--ink-mid); line-height: 1.85; margin: 1.2rem 0 2rem; }
   .contact-form { display: flex; flex-direction: column; gap: 1rem; }
-  .contact-form input, .contact-form textarea {
-    width: 100%; background: transparent; border: none;
-    border-bottom: 0.5px solid var(--border-strong);
-    padding: 0.9rem 0; font-family: var(--sans); font-size: 0.9rem; font-weight: 400;
-    color: var(--ink); outline: none; transition: border-color 0.2s; resize: none;
-  }
+  .contact-form input, .contact-form textarea { width: 100%; background: transparent; border: none; border-bottom: 0.5px solid var(--border-strong); padding: 0.9rem 0; font-family: var(--sans); font-size: 0.9rem; font-weight: 400; color: var(--ink); outline: none; transition: border-color 0.2s; resize: none; }
   body.zh .contact-form input, body.zh .contact-form textarea { font-family: var(--sans-cn); }
   .contact-form input::placeholder, .contact-form textarea::placeholder { color: var(--ink-light); }
   .contact-form input:focus, .contact-form textarea:focus { border-bottom-color: var(--gold); }
   .contact-form textarea { min-height: 90px; }
-  .contact-submit {
-    display: inline-flex; align-items: center; gap: 0.6rem;
-    font-family: var(--sans); font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase;
-    color: var(--warm-white); background: var(--ink); border: none;
-    padding: 1rem 2rem; cursor: pointer; transition: background 0.2s;
-    align-self: flex-start; margin-top: 0.4rem;
-  }
+  .contact-submit { display: inline-flex; align-items: center; gap: 0.6rem; font-family: var(--sans); font-size: 0.76rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--warm-white); background: var(--ink); border: none; padding: 1rem 2rem; cursor: pointer; transition: background 0.2s; align-self: flex-start; margin-top: 0.4rem; }
   body.zh .contact-submit { font-family: var(--sans-cn); letter-spacing: 0.05em; }
   .contact-submit:hover { background: var(--gold); }
 
-  /* FOOTER */
   footer { padding: 2.5rem var(--px); border-top: 0.5px solid var(--border); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
   .footer-logo { font-family: var(--serif); font-size: 1rem; font-weight: 500; color: var(--ink); }
   .footer-logo span { color: var(--gold); }
   .footer-locations { font-size: 0.75rem; letter-spacing: 0.08em; color: var(--ink-light); text-transform: uppercase; }
   .footer-copy { font-size: 0.75rem; color: var(--ink-light); }
 
-  /* MOBILE */
   @media (max-width: 768px) {
     :root { --px: 1.25rem; }
     .nav-links { display: none; }
@@ -315,12 +187,12 @@
     .how-modes { gap: 1rem; }
     footer { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
     .nav-right { gap: 1rem; }
+    .team-photo { width: 100px; height: 120px; }
   }
 </style>
 </head>
 <body id="body">
 
-<!-- MOBILE MENU -->
 <div class="mobile-menu" id="mobileMenu">
   <button class="mobile-menu-close" onclick="document.getElementById('mobileMenu').classList.remove('open')">✕</button>
   <a href="#who" onclick="document.getElementById('mobileMenu').classList.remove('open')" data-en="About" data-zh="关于我们">About</a>
@@ -335,7 +207,6 @@
   </div>
 </div>
 
-<!-- NAV -->
 <nav>
   <a href="#" class="nav-logo">Sino<span>Atlantic</span> Partners</a>
   <div class="nav-right">
@@ -357,29 +228,27 @@
   </div>
 </nav>
 
-<!-- HERO -->
 <section class="hero">
   <div class="hero-bg-line"></div>
   <div class="hero-bg-dot"></div>
   <div class="hero-bg-dot-2"></div>
   <p class="hero-label" data-en="China · Europe · Technology" data-zh="中国 · 欧洲 · 科技">China · Europe · Technology</p>
-  <h1 data-en="We sit where Europe and China <em>meet.</em><br>We build partnerships that hold."   data-zh="我们扎根于中欧两端，<br>帮您搭建<em>真正落地</em>的合作关系。">We sit where Europe and China <em>meet.</em><br>We build partnerships that hold.</h1>
-  <p class="hero-sub"   data-en="A boutique advisory firm for the China - Europe technology corridor, working as an embedded extension of your team rather than a distant external advisor."   data-zh="深耕中欧科技走廊的精品顾问机构，作为您团队的深度延伸，而非置身事外的外部顾问。">A boutique advisory firm for the China - Europe technology corridor, working as an embedded extension of your team rather than a distant external advisor.</p>
-  <a href="#contact" class="hero-cta" data-en="Start a conversation →" data-zh="与我们聊聊 →">Start a conversation <span class="arrow">→</span></a>
+  <h1 data-en="We sit where Europe and China <em>meet.</em><br>We build partnerships that hold." data-zh="我们扎根于中欧两端，<br>帮您搭建<em>真正落地</em>的合作关系。">We sit where Europe and China <em>meet.</em><br>We build partnerships that hold.</h1>
+  <p class="hero-sub" data-en="A boutique advisory firm for the China - Europe technology corridor, working as an embedded extension of your team rather than a distant external advisor." data-zh="深耕中欧科技走廊的精品顾问机构，作为您团队的深度延伸，而非置身事外的外部顾问。">A boutique advisory firm for the China - Europe technology corridor, working as an embedded extension of your team rather than a distant external advisor.</p>
+  <a href="mailto:info@sinoatlantic-partners.com" class="hero-cta" data-en="Start a conversation →" data-zh="与我们对话 →">Start a conversation <span class="arrow">→</span></a>
 </section>
 
-<!-- WHO WE ARE -->
 <section class="who" id="who">
   <div class="who-text">
-    <p class="section-label" style="font-size:11.2px;color:var(--gold);letter-spacing:0.18em;text-transform:uppercase;font-weight:400;font-family:var(--sans);" data-en="Who we are" data-zh="我们是谁">Who we are</p>
+    <p class="section-label" style="font-size:14.6px;color:var(--gold);letter-spacing:0.18em;text-transform:uppercase;font-weight:400;font-family:var(--sans);" data-en="Who we are" data-zh="我们是谁">Who we are</p>
     <h2 data-en="Built on both sides of the bridge" data-zh="根植两端，方能架桥">Built on both sides of the bridge</h2>
-    <p data-en="SinoAtlantic Partners brings together two founding partners with 40+ years of technology leadership across China, Asia-Pacific, and Europe, backed by a proprietary AI intelligence capability that makes counterparty vetting and market monitoring forward-looking rather than periodic." data-zh="SinoAtlantic Partners 由两位创始合伙人联合创立，合计超过40年的科技行业领导经验，覆盖中国、亚太及欧洲市场。我们自主研发了AI情报系统，让交易对手尽调和市场监测从定期回顾转变为实时动态预警。">SinoAtlantic Partners brings together two founding partners with 40+ years of technology leadership across China, Asia-Pacific, and Europe, backed by a proprietary AI intelligence capability that makes counterparty vetting and market monitoring forward-looking rather than periodic.</p>
-    <p data-en="We operate as an embedded extension of our clients' teams on both sides of the China–Europe technology corridor, with a European base in Lisbon and presence in Shanghai and Beijing."     data-zh="我们深度嵌入客户团队，在中欧科技走廊两端同步推进，欧洲总部设于里斯本，国内驻扎上海与北京。">We operate as an embedded extension of our clients' teams on both sides of the China–Europe technology corridor, with a European base in Lisbon and presence in Shanghai and Beijing.</p>
+    <p data-en="SinoAtlantic Partners brings together two founding partners with combined 40+ years of technology leadership across China, Asia-Pacific, and Europe, backed by a proprietary AI intelligence capability that makes counterparty vetting and market monitoring forward-looking rather than periodic." data-zh="SinoAtlantic Partners 由两位创始合伙人联合创立，合计超过40年的科技行业领导经验，覆盖中国、亚太及欧洲市场。我们自主研发了AI情报系统，让交易对手尽调和市场监测从定期回顾转变为实时动态预警。">SinoAtlantic Partners brings together two founding partners with combined 40+ years of technology leadership across China, Asia-Pacific, and Europe, backed by a proprietary AI intelligence capability that makes counterparty vetting and market monitoring forward-looking rather than periodic.</p>
+    <p data-en="We operate as an embedded extension of our clients' teams on both sides of the China–Europe technology corridor, with a European base in Lisbon and presence in Shanghai and Beijing." data-zh="我们深度嵌入客户团队，在中欧科技走廊两端同步推进，欧洲总部设于里斯本，国内驻扎上海与北京。">We operate as an embedded extension of our clients' teams on both sides of the China–Europe technology corridor, with a European base in Lisbon and presence in Shanghai and Beijing.</p>
   </div>
   <div class="who-visual">
     <div class="who-stat">
       <div class="who-stat-num">40+</div>
-      <div class="who-stat-label" data-en="Years of combined technology leadership across China, Asia-Pacific, and Europe" data-zh="跨中国、亚太及欧洲的科技行业领导经验（合计年数）">Years of combined technology leadership across China, Asia-Pacific, and Europe</div>
+      <div class="who-stat-label" data-en="Years of combined technology leadership across China, Asia-Pacific, and Europe" data-zh="跨中国、亚太及欧洲的科技行业领导年限">Years of combined technology leadership across China, Asia-Pacific, and Europe</div>
     </div>
     <div class="who-stat">
       <div class="who-stat-num">3</div>
@@ -392,16 +261,15 @@
   </div>
 </section>
 
-<!-- WHAT WE DO -->
 <section class="what" id="what">
   <p class="section-label" data-en="What we do" data-zh="我们做什么">What we do</p>
-  <h2 data-en="We work on both sides of the corridor" data-zh="走廊两端，我们同步出力">We work on both sides of the corridor</h2>
-  <p class="what-intro" data-en="Whether you are a European company looking east or a Chinese technology firm building a durable European presence, we design and execute the strategy alongside you." data-zh="无论您是想向东布局的欧洲企业，还是希望在欧洲站稳脚跟的中国科技公司，我们都能和您一起想清楚、做到位。">Whether you are a European company looking east or a Chinese technology firm building a durable European presence, we design and execute the strategy alongside you.</p>
+  <h2 data-en="We work on both sides of the corridor" data-zh="立足走廊两端，服务双向布局">We work on both sides of the corridor</h2>
+  <p class="what-intro" data-en="Whether you are a European company looking east or a Chinese technology firm building a durable European presence, we design and execute the strategy alongside you." data-zh="无论是向东布局的欧洲企业，还是谋求在欧洲稳扎稳打的中国科技公司，我们都与您并肩制定策略、推进落地。">Whether you are a European company looking east or a Chinese technology firm building a durable European presence, we design and execute the strategy alongside you.</p>
   <div class="what-grid">
     <div class="what-card">
       <span class="what-card-tag" data-en="For European companies" data-zh="面向欧洲企业">For European companies</span>
       <h3 data-en="Entering or de-risking your China relationship" data-zh="进入中国，或把对华合作的风险降下来">Entering or de-risking your China relationship</h3>
-      <p data-en="We design and execute a practical China strategy — sourcing critical hardware and components, identifying aligned investors and partners, finding co-development opportunities that strengthen your product or supply chain, or in select cases, exploring the China market for a highly differentiated offering. The goal is always the same: resilient, self-reliant partnerships built for the long term."       data-zh="我们制定并落地务实的中国策略——找货源、找投资方、找联合开发伙伴，乃至针对高度差异化的产品探索中国市场机会。目标只有一个：建立真正扎实、能独立运转的长期合作关系。">We design and execute a practical China strategy — sourcing critical hardware and components, identifying aligned investors and partners, finding co-development opportunities that strengthen your product or supply chain, or in select cases, exploring the China market for a highly differentiated offering. The goal is always the same: resilient, self-reliant partnerships built for the long term.</p>
+      <p data-en="We design and execute a practical China strategy — sourcing critical hardware and components, identifying aligned investors and partners, finding co-development opportunities that strengthen your product or supply chain, or in select cases, exploring the China market for a highly differentiated offering. The goal is always the same: resilient, self-reliant partnerships built for the long term." data-zh="我们制定并落地务实的中国策略——找货源、找投资方、找联合开发伙伴，乃至针对高度差异化的产品探索中国市场机会。目标只有一个：建立真正扎实、能独立运转的长期合作关系。">We design and execute a practical China strategy — sourcing critical hardware and components, identifying aligned investors and partners, finding co-development opportunities that strengthen your product or supply chain, or in select cases, exploring the China market for a highly differentiated offering. The goal is always the same: resilient, self-reliant partnerships built for the long term.</p>
     </div>
     <div class="what-card">
       <span class="what-card-tag" data-en="For Chinese tech companies" data-zh="面向中国科技企业">For Chinese tech companies</span>
@@ -411,16 +279,15 @@
   </div>
 </section>
 
-<!-- HOW WE WORK -->
 <section class="how" id="how">
   <p class="section-label" data-en="How we work" data-zh="我们怎么合作">How we work</p>
-  <h2 data-en="Small, senior, and embedded"   data-zh="敏捷、资深、深度融入">Small, senior, and embedded</h2>
-  <p class="how-intro" data-en="We operate as a small, senior team. Every engagement is led directly by a partner — there are no junior analysts running your work. Engagements begin with a scoping conversation, not a lengthy proposal process."   data-zh="我们以敏捷的资深团队运作。每个项目由合伙人亲自主导，不会交由初级人员执行。合作从一次厘清需求的对话开始，省去冗长的提案流程。">We operate as a small, senior team. Every engagement is led directly by a partner — there are no junior analysts running your work. Engagements begin with a scoping conversation, not a lengthy proposal process.</p>
+  <h2 data-en="Small, senior, and embedded" data-zh="敏捷、资深、深度融入">Small, senior, and embedded</h2>
+  <p class="how-intro" data-en="We operate as a small, senior team. Every engagement is led directly by a partner — there are no junior analysts running your work. Engagements begin with a scoping conversation, not a lengthy proposal process." data-zh="我们以敏捷的资深团队运作。每个项目由合伙人亲自主导，不会交由初级人员执行。合作从一次厘清需求的对话开始，省去冗长的提案流程。">We operate as a small, senior team. Every engagement is led directly by a partner — there are no junior analysts running your work. Engagements begin with a scoping conversation, not a lengthy proposal process.</p>
   <div class="how-modes">
     <div class="how-mode">
       <div class="how-mode-num">01</div>
       <h3 data-en="Project-based" data-zh="单项目合作">Project-based</h3>
-      <p data-en="A defined scope, a clear deliverable, a fixed timeline. Examples include market entry assessments, counterparty vetting, or designing specific transaction and partnership structures."       data-zh="范围清晰、交付明确、时间确定。典型项目包括市场进入评估、交易对手尽调，或具体交易与合作架构的设计。">A defined scope, a clear deliverable, a fixed timeline. Examples include market entry assessments, counterparty vetting, or designing specific transaction and partnership structures.</p>
+      <p data-en="A defined scope, a clear deliverable, a fixed timeline. Examples include market entry assessments, counterparty vetting, or designing specific transaction and partnership structures." data-zh="范围清晰、交付明确、时间确定。典型项目包括市场进入评估、交易对手尽调，或具体交易与合作架构的设计。">A defined scope, a clear deliverable, a fixed timeline. Examples include market entry assessments, counterparty vetting, or designing specific transaction and partnership structures.</p>
     </div>
     <div class="how-mode">
       <div class="how-mode-num">02</div>
@@ -435,15 +302,21 @@
   </div>
 </section>
 
-<!-- TEAM -->
 <section class="about" id="team">
   <p class="section-label" data-en="Our partners" data-zh="我们的合伙人">Our partners</p>
   <h2 data-en="The people you will actually work with" data-zh="真正跟您对接的人">The people you will actually work with</h2>
   <p class="about-intro" data-en="We are a boutique advisory firm built around one belief: the most consequential partnerships between European and Chinese companies are won or lost not on strategy documents, but on trust, judgment, and the ability to operate fluently on both sides of the table." data-zh="我们坚信，中欧企业间真正有价值的合作，成败从来不取决于战略文件写得多漂亮，而在于信任是否到位、判断是否精准，以及能否在谈判桌两端都游刃有余。">We are a boutique advisory firm built around one belief: the most consequential partnerships between European and Chinese companies are won or lost not on strategy documents, but on trust, judgment, and the ability to operate fluently on both sides of the table.</p>
   <div class="team-grid">
+
+    <!-- June Zhu -->
     <div class="team-card">
-      <div class="team-name" data-en="June Zhu" data-zh="朱君">June Zhu</div>
-      <div class="team-loc">Austin · Shanghai · Lisbon</div>
+      <div class="team-header">
+        <div class="team-header-text">
+          <div class="team-name" data-en="June Zhu" data-zh="朱君">June Zhu</div>
+          <div class="team-loc">Austin · Shanghai · Lisbon</div>
+        </div>
+        <img class="team-photo" src="https://raw.githubusercontent.com/easyspace-ai/static/refs/heads/main/images/zhujun.jpg" alt="June Zhu" referrerpolicy="no-referrer">
+      </div>
       <div class="team-bio">
         <p data-en="Twenty-five years of technology leadership across research and development, go-to-market, and commercial strategy at leading engineering and B2B technology companies spanning the United States, China, and Asia-Pacific." data-zh="二十五年科技行业从业经历，横跨美国、中国及亚太，历任顶尖工程与B2B科技企业的研发、市场拓展及商业战略要职。">Twenty-five years of technology leadership across research and development, go-to-market, and commercial strategy at leading engineering and B2B technology companies spanning the United States, China, and Asia-Pacific.</p>
         <p data-en="Built a high-performance marketing and business development organisation from the ground up, driving more than 5× regional revenue growth over eight years through close partnership with sales and technology partners." data-zh="白手起家搭建起高绩效的市场与业务拓展团队，八年间携手销售及技术伙伴推动区域营收增长超过5倍。">Built a high-performance marketing and business development organisation from the ground up, driving more than 5× regional revenue growth over eight years through close partnership with sales and technology partners.</p>
@@ -451,27 +324,34 @@
         <p data-en="Today, she draws on this experience to help European and Chinese technology companies design practical cross-border strategies and convert partnerships into durable revenue." data-zh="如今，她将这些积累转化为实践，协助中欧科技企业设计切实可行的跨境战略，将合作关系转化为持久稳定的营收。">Today, she draws on this experience to help European and Chinese technology companies design practical cross-border strategies and convert partnerships into durable revenue.</p>
       </div>
     </div>
+
+    <!-- Lexie Pan -->
     <div class="team-card">
-      <div class="team-name" data-en="Lexie Pan" data-zh="潘宇">Lexie Pan</div>
-      <div class="team-loc">Shanghai · Beijing</div>
+      <div class="team-header">
+        <div class="team-header-text">
+          <div class="team-name" data-en="Lexie Pan" data-zh="潘宇">Lexie Pan</div>
+          <div class="team-loc">Shanghai · Beijing</div>
+        </div>
+        <img class="team-photo" src="https://raw.githubusercontent.com/easyspace-ai/static/refs/heads/main/images/panyu.jpg" alt="Lexie Pan" referrerpolicy="no-referrer">
+      </div>
       <div class="team-bio">
         <p data-en="Twenty years of commercial and operational leadership at multinational Fortune 500 firms, where she became the first Chinese national to lead a global business unit." data-zh="二十年跨国财富500强企业商业与运营管理经验，是首位执掌全球业务单元的中国籍高管。">Twenty years of commercial and operational leadership at multinational Fortune 500 firms, where she became the first Chinese national to lead a global business unit.</p>
         <p data-en="Turned around a $200M+ test and measurement operation spanning the full industrial value chain — from semiconductors and automotive to electronics contract manufacturers — and built seven new businesses and functions from the ground up." data-zh="成功扭转一个规模逾2亿美元的测试测量业务，业务范围覆盖半导体、汽车到电子合同制造商的完整工业链条，同时从零孵化七项新业务与职能。">Turned around a $200M+ test and measurement operation spanning the full industrial value chain — from semiconductors and automotive to electronics contract manufacturers — and built seven new businesses and functions from the ground up.</p>
-        <p data-en="Her 'In China For China' strategy was recognised as a model open innovation centre by the Pudong Government, where she was invited as the sole enterprise speaker at the district's open innovation conference. She also led an AI-driven intelligent transformation in manufacturing and R&D." data-zh="其"在中国、为中国"战略获浦东政府认定为开放创新示范中心，她本人也作为唯一企业代表受邀在区级开放创新大会上发言。此外，她还主导推动了制造与研发领域的AI智能化转型。">Her 'In China For China' strategy was recognised as a model open innovation centre by the Pudong Government, where she was invited as the sole enterprise speaker at the district's open innovation conference. She also led an AI-driven intelligent transformation in manufacturing and R&D.</p>
+        <p data-en="Her 'In China For China' strategy was recognised as a model open innovation centre by the Pudong Government, where she was invited as the sole enterprise speaker at the district's open innovation conference. She also led an AI-driven intelligent transformation in manufacturing and R&amp;D." data-zh="其"在中国、为中国"战略获浦东政府认定为开放创新示范中心，她本人也作为唯一企业代表受邀在区级开放创新大会上发言。此外，她还主导推动了制造与研发领域的AI智能化转型。">Her 'In China For China' strategy was recognised as a model open innovation centre by the Pudong Government, where she was invited as the sole enterprise speaker at the district's open innovation conference. She also led an AI-driven intelligent transformation in manufacturing and R&amp;D.</p>
         <p data-en="She now applies this track record to guide Chinese technology firms in building credible, revenue-generating European footholds, and to shape the AI-driven intelligence methodology that underpins SinoAtlantic's advisory work." data-zh="如今，她将丰富的从业经历转化为实践指引，帮助中国科技企业在欧洲建立有公信力、能产生实际营收的市场根基，同时主导构建支撑 SinoAtlantic Partners 顾问工作的 AI 情报方法论。">She now applies this track record to guide Chinese technology firms in building credible, revenue-generating European footholds, and to shape the AI-driven intelligence methodology that underpins SinoAtlantic's advisory work.</p>
       </div>
     </div>
+
   </div>
 </section>
 
-<!-- INTELLIGENCE -->
 <section class="intel" id="intelligence">
   <div class="intel-inner">
     <div class="intel-text">
-      <p class="section-label" style="font-size:11.2px;color:var(--gold);letter-spacing:0.18em;text-transform:uppercase;font-weight:400;font-family:var(--sans);" data-en="Our intelligence methodology" data-zh="我们的情报方法">Our intelligence methodology</p>
-      <h2 data-en="Forward-looking, not periodic" data-zh="实时预警，不是事后复盘">Forward-looking, not periodic</h2>
-      <p data-en="Our work is supported by a proprietary AI intelligence methodology that delivers counterparty vetting and market insights that are dynamic and continuously updated — at a fraction of the cost of maintaining that capability in-house." data-zh="我们自主研发了一套AI情报方法论，能持续动态更新交易对手尽调和市场洞察——成本只是自建同等能力的一个零头。">Our work is supported by a proprietary AI intelligence methodology that delivers counterparty vetting and market insights that are dynamic and continuously updated — at a fraction of the cost of maintaining that capability in-house.</p>
-      <p data-en="Where conventional advisory relies on periodic reviews, our approach surfaces risks as they emerge: tracking changes in ultimate beneficial ownership, monitoring new regulatory filings, and connecting corporate structures across jurisdictions without being told where to look." data-zh="传统顾问靠定期审查，我们的方法是风险一冒头就能抓到：追踪最终受益人变化、监控最新监管申报、跨辖区串联企业架构——不需要有人告诉我们往哪儿看。">Where conventional advisory relies on periodic reviews, our approach surfaces risks as they emerge: tracking changes in ultimate beneficial ownership, monitoring new regulatory filings, and connecting corporate structures across jurisdictions without being told where to look.</p>
+      <p class="section-label" style="font-size:14.6px;color:var(--gold);letter-spacing:0.18em;text-transform:uppercase;font-weight:400;font-family:var(--sans);" data-en="Our intelligence methodology" data-zh="我们的情报方法">Our intelligence methodology</p>
+      <h2 data-en="Forward-looking, not periodic" data-zh="实时洞察，而非定期回顾">Forward-looking, not periodic</h2>
+      <p data-en="Our work is supported by a proprietary AI intelligence methodology that delivers counterparty vetting and market insights that are dynamic and continuously updated — at a fraction of the cost of maintaining that capability in-house." data-zh="我们自主研发了一套AI情报方法论，提供持续动态更新的交易对手尽调与市场洞察——成本仅为自建同等能力的一小部分。">Our work is supported by a proprietary AI intelligence methodology that delivers counterparty vetting and market insights that are dynamic and continuously updated — at a fraction of the cost of maintaining that capability in-house.</p>
+      <p data-en="Where conventional advisory relies on periodic reviews, our approach surfaces risks as they emerge: tracking changes in ultimate beneficial ownership, monitoring new regulatory filings, and connecting corporate structures across jurisdictions without being told where to look." data-zh="传统顾问依赖定期审查，我们的方法在风险初现时即能捕捉：追踪最终受益人变动、监控最新监管申报，并在无需指引的情况下跨辖区串联企业架构。">Where conventional advisory relies on periodic reviews, our approach surfaces risks as they emerge: tracking changes in ultimate beneficial ownership, monitoring new regulatory filings, and connecting corporate structures across jurisdictions without being told where to look.</p>
     </div>
     <div class="intel-pillars">
       <div class="intel-pillar">
@@ -499,14 +379,13 @@
   </div>
 </section>
 
-<!-- PORTUGAL -->
 <section class="portugal" id="portugal">
   <div class="portugal-inner">
     <div class="portugal-text">
-      <p class="section-label" style="font-size:11.2px;color:var(--gold);letter-spacing:0.18em;text-transform:uppercase;font-weight:400;font-family:var(--sans);" data-en="Why Portugal" data-zh="为什么选里斯本">Why Portugal</p>
-      <h2 data-en="A stable bridge between East and West" data-zh="东西方之间，一个靠得住的落脚点">A stable bridge between East and West</h2>
-      <p data-en="Our European base is Lisbon — a stable European Union jurisdiction with one of the warmest and most consistent bilateral relationships with China in Europe." data-zh="我们的欧洲总部在里斯本——欧盟框架内稳定可靠的司法辖区，葡萄牙也是欧洲对华关系最友好、最持续的国家之一。">Our European base is Lisbon — a stable European Union jurisdiction with one of the warmest and most consistent bilateral relationships with China in Europe.</p>
-      <p data-en="Portugal offers a unique combination of institutional stability, geographic position, and relationship capital that makes it the natural home for work that requires trust on both sides of the table." data-zh="制度稳定、地理位置好、积累了真实的双边信任——这让葡萄牙成为需要在两端都说得上话的工作的天然根据地。">Portugal offers a unique combination of institutional stability, geographic position, and relationship capital that makes it the natural home for work that requires trust on both sides of the table.</p>
+      <p class="section-label" style="font-size:14.6px;color:var(--gold);letter-spacing:0.18em;text-transform:uppercase;font-weight:400;font-family:var(--sans);" data-en="Why Portugal" data-zh="为什么选里斯本">Why Portugal</p>
+      <h2 data-en="A stable bridge between East and West" data-zh="东西方之间，稳固可信的桥头堡">A stable bridge between East and West</h2>
+      <p data-en="Our European base is Lisbon — a stable European Union jurisdiction with one of the warmest and most consistent bilateral relationships with China in Europe." data-zh="我们的欧洲总部设于里斯本——欧盟框架内的稳定法律辖区，葡萄牙也是欧洲对华关系最稳定友好的国家之一。">Our European base is Lisbon — a stable European Union jurisdiction with one of the warmest and most consistent bilateral relationships with China in Europe.</p>
+      <p data-en="Portugal offers a unique combination of institutional stability, geographic position, and relationship capital that makes it the natural home for work that requires trust on both sides of the table." data-zh="制度稳定、地理位置独特、双边信任资本深厚——葡萄牙是需要在中欧两端建立互信的工作的理想根据地。">Portugal offers a unique combination of institutional stability, geographic position, and relationship capital that makes it the natural home for work that requires trust on both sides of the table.</p>
     </div>
     <div class="portugal-facts">
       <div class="portugal-fact">
@@ -541,7 +420,6 @@
   </div>
 </section>
 
-<!-- CONTACT -->
 <section class="contact" id="contact">
   <div class="contact-inner">
     <div class="contact-text">
@@ -559,21 +437,21 @@
   </div>
 </section>
 
-<!-- FOOTER -->
 <footer>
   <div class="footer-logo">Sino<span>Atlantic</span> Partners</div>
+  <div class="footer-email" style="font-size:0.75rem;color:var(--ink-light);">Email: <a href="mailto:info@sinoatlantic-partners.com" style="color:var(--gold);text-decoration:none;">info@sinoatlantic-partners.com</a></div>
   <div class="footer-locations">Lisbon · Shanghai · Beijing</div>
   <div class="footer-copy">© 2025 SinoAtlantic Partners</div>
 </footer>
 
 <script>
   function sendEmail() {
-    const name = document.getElementById('contact-name').value;
-    const email = document.getElementById('contact-email').value;
-    const linkedin = document.getElementById('contact-linkedin').value;
-    const message = document.getElementById('contact-message').value;
-    const subject = encodeURIComponent('Enquiry from ' + (name || 'website visitor'));
-    const body = encodeURIComponent(
+    var name = document.getElementById('contact-name').value;
+    var email = document.getElementById('contact-email').value;
+    var linkedin = document.getElementById('contact-linkedin').value;
+    var message = document.getElementById('contact-message').value;
+    var subject = encodeURIComponent('Enquiry from ' + (name || 'website visitor'));
+    var body = encodeURIComponent(
       (name ? 'Name: ' + name + '\n' : '') +
       (email ? 'Email: ' + email + '\n' : '') +
       (linkedin ? 'LinkedIn: ' + linkedin + '\n' : '') +
@@ -582,38 +460,21 @@
     window.location.href = 'mailto:info@sinoatlantic-partners.com?subject=' + subject + '&body=' + body;
   }
 
-  let currentLang = 'en';
+  var currentLang = 'en';
+
+  function setLang(lang) {
     currentLang = lang;
-    const body = document.getElementById('body');
-
-    // Toggle body class for font switching
-    if (lang === 'zh') {
-      body.classList.add('zh');
-    } else {
-      body.classList.remove('zh');
-    }
-
-    // Update lang buttons
+    var b = document.getElementById('body');
+    if (lang === 'zh') { b.classList.add('zh'); } else { b.classList.remove('zh'); }
     document.getElementById('btn-en').classList.toggle('active', lang === 'en');
     document.getElementById('btn-zh').classList.toggle('active', lang === 'zh');
-
-    // Update all elements with data-en / data-zh
-    document.querySelectorAll('[data-en]').forEach(el => {
-      const val = el.getAttribute('data-' + lang);
-      if (val !== null) {
-        if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
-        } else {
-          el.innerHTML = val;
-        }
-      }
+    document.querySelectorAll('[data-en]').forEach(function(el) {
+      var val = el.getAttribute('data-' + lang);
+      if (val !== null) { el.innerHTML = val; }
     });
-
-    // Update placeholders
-    document.querySelectorAll('[data-placeholder-en]').forEach(el => {
+    document.querySelectorAll('[data-placeholder-en]').forEach(function(el) {
       el.placeholder = el.getAttribute('data-placeholder-' + lang);
     });
-
-    // Update html lang attr
     document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
   }
 </script>
